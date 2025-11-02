@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess Game</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- First Box Ata   -->
+
+    <div id="firstBox">
+      <h1 class="first">Number Guessing Game</h1>
+      <div class=""><button id="one">Start</button></div>
+    </div>
+
+    <!-- second box Ata  -->
+
+    <div id="secondBox" hidden>
+      <h1 class="second">You can Play the Game ??</h1>
+      <input type="text" placeholder=" First Player Name  " id="numone" />
+      <div class=""><button id="two">Start Game</button></div>
+      <h3 id="playerone" hidden>Name Is Missing</h3>
+    </div>
+
+    <!-- Third Box ata  -->
+
+    <div id="thirdBox" hidden  >
+      <h1 id="Third"></h1>
+      <input type="number" placeholder="Give a number 0 - 10" id="numThree" />
+      <div class=""><button id="tpone">Let’s Play</button></div>
+      <h3 id="playerTwo" hidden></h3>
+    </div>
+
+    <!-- Four box ata  -->
+
+    <div id="fourBox" hidden>
+      <h1 class="Four">Wanna Play game?</h1>
+      <input
+        type="text"
+        placeholder="Please Write Player - 02 Name"
+        id="numFour"
+      />
+      <div class=""><button id="tpTwo">Start Game</button></div>
+      <h3 id="PlayerFour" hidden>Name Is Missing</h3>
+    </div>
+
+    <!-- Box Five Ata  -->
+
+    <div id="fiveBox" hidden>
+      <h1 id="Five"></h1>
+      <input
+        type="number"
+        placeholder="Give a number 0 is out of 9"
+        id="numFive"
+      />
+      <div class=""><button id="tpThree">Let’s Play</button></div>
+      <h3 id="PlayerFive" hidden>Please give a number</h3>
+    </div>
+
+    <!-- LAst box ata   box Six  -->
+
+    <div id="sixBox" hidden>
+      <h1 id="Six"></h1>
+      <div class=""><button id="numSix">Try Again</button></div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
